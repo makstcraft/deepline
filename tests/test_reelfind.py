@@ -23,6 +23,7 @@ sys.path.insert(0, str(ROOT))
 from deepline import reelfind  # noqa: E402
 
 FIX = ROOT / "tests" / "fixtures"
+FIXTURES_OK = (FIX / "badbox_cut_bottom.png").exists()
 CLIP = ROOT / "data" / "ai" / "real" / "Flimsy_Rod" / "20261210-164913"
 # boxes as fractions of the Roblox client area (from the autotest's live.jsonl)
 STORED = {"rx": 0.29797, "ry": 0.76111, "rw": 0.40436, "rh": 0.13611}
@@ -115,6 +116,9 @@ def test_progress_visible():
 
 
 def main() -> int:
+    if not FIXTURES_OK:
+        print("SKIP: tests/fixtures (game screenshots) are not in this repository")
+        return 0
     m = _model()
     fails = 0
     tests = [(test_bad_box_fixtures_are_cut, False), (test_progress_visible, False),

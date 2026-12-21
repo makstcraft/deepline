@@ -44,6 +44,9 @@ def run(m, rect_rel, shot):
 
 
 def main() -> int:
+    if not RF.FIXTURES_OK:
+        print("SKIP: tests/fixtures (game screenshots) are not in this repository")
+        return 0
     m = RF._model()
     if m is None:
         print("SKIP (no model file)")

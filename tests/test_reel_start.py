@@ -27,6 +27,7 @@ from deepline.ai.fusion import FusedReelDetector  # noqa: E402
 from tests import test_reelfind as RF  # noqa: E402
 
 FIX = ROOT / "tests" / "fixtures"
+FIXTURES_OK = (FIX / "world_false_start.png").exists()
 
 
 class Clock:
@@ -73,6 +74,9 @@ def frames_to_start(e, clock, n=12, t_after_cast=2.0):
 
 
 def main() -> int:
+    if not FIXTURES_OK:
+        print("SKIP: tests/fixtures (game screenshots) are not in this repository")
+        return 0
     m = RF._model()
     if m is None:
         print("SKIP (no model file)")

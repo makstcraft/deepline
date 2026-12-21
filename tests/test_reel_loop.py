@@ -255,6 +255,8 @@ def test_loop_never_blocks_on_locator():
     e, _ = engine(det, {"reel.lost_frames": 3})
 
     from tests import test_reelfind as RF
+    if not RF.FIXTURES_OK:
+        return "SKIP (tests/fixtures not in this repository)"
     m = RF._model()
     if m is None:
         return "SKIP (no model file)"

@@ -79,7 +79,7 @@ None unused, none dropped.
 | asset | class | why |
 |---|---|---|
 | `assets/deepline-256.png`, `deepline.ico` | MACRO-SUPPORT | window / installer icon |
-| `deepline/ui/web/fonts/*` (Fredoka, Geist, Geist Mono) | CORE | UI fonts (all referenced in fonts.css) |
+| `deepline/ui/web/fonts/*` | not in this repository | UI falls back to system fonts |
 | `deepline/ai/assets/*` | CORE (Fathom training) | rod skins for the synthetic generator |
 | `models/reelnet.int8.onnx`, `reelnet.onnx` | CORE | Fathom app model (INT8) + fp32 |
 | `models/reelnet_B2.onnx`, `flimsy.reelnet.int8.onnx`, `rod_models.json` | CORE (pinned) | kept on disk by rule; unread at runtime |

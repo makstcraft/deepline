@@ -82,6 +82,9 @@ def make_engine(frame, reel_end="reel ended", prog=0.5):
 
 
 def main() -> int:
+    if not (CAUGHT_FRAME.exists() and REEL_FRAME.exists()):
+        print("SKIP: recorded game frames (data/ai/real) are not in this repository")
+        return 0
     if ocr._load() is None:
         print("SKIP: Windows OCR unavailable")
         return 0

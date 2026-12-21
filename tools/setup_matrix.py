@@ -94,6 +94,9 @@ def holds_bar(new, box, H):
 
 
 def main() -> int:
+    if not (ROOT / "tests" / "fixtures" / "badbox_cut_bottom.png").exists():
+        print("SKIP: tests/fixtures (game screenshots) are not in this repository")
+        return 1
     from tests.test_reelfind import _model
     from deepline import catchtext
     m = _model()

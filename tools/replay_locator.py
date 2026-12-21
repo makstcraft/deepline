@@ -165,6 +165,9 @@ def run(model, rod, clip, idx, variant, drop, prog_delay):
 
 
 def main() -> int:
+    if not (ROOT / "tests" / "fixtures" / "badbox_cut_bottom.png").exists():
+        print("SKIP: tests/fixtures (game screenshots) are not in this repository")
+        return 1
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-reels", type=int, default=20)
     ap.add_argument("--rods", default="Flimsy_Rod",
