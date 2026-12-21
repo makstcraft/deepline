@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/logo-wordmark.svg" width="420" alt="Deepline logo: a fishing line dropping past depth marks into an orange bobber, next to the name Deepline">
+</p>
+
 <h1 align="center">Deepline</h1>
 
 <p align="center">An external, pixel-only fishing macro for the Roblox game Fisch, on Windows 10/11.</p>
@@ -59,7 +63,6 @@ Windows 10 and 11. Tested on Windows 10 (build 19045); Windows 11 is not yet ver
 |---|---|
 | Code layout | [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) |
 | Parked code | [`docs/PARKING.md`](./docs/PARKING.md) |
-| Synthetic reel training | [`docs/synthetic-reels.md`](./docs/synthetic-reels.md) |
 | Offline detector replay | `.venv\Scripts\python -m deepline.replay <recording folder>` |
 
 ## License

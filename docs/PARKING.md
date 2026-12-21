@@ -99,4 +99,4 @@ The three models were untracked (gitignored) files, so they were moved on disk (
 | `extras.py: Extras.current_bait` | no caller; part of the experimental bait feature |
 
 ## tools/
-`build_release.py`, `dry_build.py`, `train_capped.py`, `make_icon.py`, `ui_grab.py`, `rec_client.py`, `autocal_replay.py`, `wheels-win.txt`: all build / record / calibration support, MACRO-SUPPORT.
+`build_release.py`, `dry_build.py`, `train_capped.py`, `make_logo.py`, `ui_grab.py`, `rec_client.py`, `autocal_replay.py`, `wheels-win.txt`: all build / record / calibration support, MACRO-SUPPORT.

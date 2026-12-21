@@ -1,4 +1,4 @@
-"""Synthetic reel strips in the looks of docs/synthetic-reels.md.
+"""Synthetic reel strips (look-reference generator for training).
 
     python tools/synth_reels.py sheet [--n 30] [--seed 0]   contact sheet -> review/
     from tools.synth_reels import sample                     (img, label) for training
