@@ -1,0 +1,22 @@
+{
+ "L1": {
+  "hist_bhattacharyya_vs_real": 0.806,
+  "edge_density": 0.0229
+ },
+ "L2": {
+  "hist_bhattacharyya_vs_real": 0.785,
+  "edge_density": 0.0345
+ },
+ "L3": {
+  "hist_bhattacharyya_vs_real": 0.777,
+  "edge_density": 0.0606
+ },
+ "L4": {
+  "hist_bhattacharyya_vs_real": 0.761,
+  "edge_density": 0.0579
+ },
+ "L5": {
+  "hist_bhattacharyya_vs_real": 0.797,
+  "edge_density": 0.0524
+ }
+}

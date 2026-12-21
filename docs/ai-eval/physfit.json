@@ -1,0 +1,95 @@
+{
+ "reels": {
+  "Flimsy_Rod": {
+   "n_reels": 50,
+   "train": 34,
+   "heldout": 16,
+   "width": 0.208,
+   "seconds": 524.5,
+   "fit": {
+    "ah": 1.5378,
+    "ar": 1.4925,
+    "k": 1.75,
+    "vmax": 0.6766,
+    "e": 0.0,
+    "lag": 10,
+    "fit_err": 0.02915
+   },
+   "validate_mean_abs_err": {
+    "0.5s": {
+     "fitted_pct": 2.84,
+     "old_pct": 3.57
+    },
+    "1.0s": {
+     "fitted_pct": 6.0,
+     "old_pct": 8.26
+    }
+   },
+   "progress": {
+    "gain_per_s_in_bar": 0.157,
+    "loss_per_s_outside": 0.013,
+    "n_in": 20203,
+    "n_out": 6570
+   },
+   "edges": {
+    "hits": 25,
+    "pct_frames_at_wall": 8.85,
+    "prog_rate_around_hits": -0.015,
+    "prog_rate_overall": 0.048,
+    "fish_outside_after_hit": 0.463
+   },
+   "progress_fit": {
+    "gain": 0.162,
+    "loss": 0.029,
+    "note": "0.5 s windows fully in / fully out of the bar: median gain, mean loss (median loss is 0)"
+   }
+  },
+  "Onirifalx": {
+   "n_reels": 6,
+   "train": 4,
+   "heldout": 2,
+   "width": 0.635,
+   "seconds": 38.4,
+   "fit": {
+    "ah": 1.7191,
+    "ar": 0.2,
+    "k": 2.0938,
+    "vmax": 0.4031,
+    "e": 0.1336,
+    "lag": 16,
+    "fit_err": 0.0212
+   },
+   "validate_mean_abs_err": {
+    "0.5s": {
+     "fitted_pct": 2.94,
+     "old_pct": 4.29
+    },
+    "1.0s": {
+     "fitted_pct": 5.16,
+     "old_pct": 8.58
+    }
+   },
+   "progress": {
+    "gain_per_s_in_bar": 0.0,
+    "loss_per_s_outside": -0.0,
+    "n_in": 1834,
+    "n_out": 420
+   },
+   "edges": {
+    "hits": 6,
+    "pct_frames_at_wall": 4.3,
+    "prog_rate_around_hits": -0.366,
+    "prog_rate_overall": 0.013,
+    "fish_outside_after_hit": 0.513
+   }
+  }
+ },
+ "old_sim": {
+  "ah": 1.1315,
+  "ar": 1.1315,
+  "k": 0.0,
+  "vmax": 0.597,
+  "e": 0.0,
+  "lag": 2
+ }
+}

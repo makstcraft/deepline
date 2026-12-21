@@ -1,0 +1,40 @@
+{
+ "Blade_of_Glop": {
+  "centred(bar&fish within 0.1 of mid)": {
+   "n": 28,
+   "bar_ok": 0.929,
+   "fish_ok": 0.857,
+   "bar_err_med": 0.0022,
+   "fish_err_med": 0.0009
+  },
+  "off_centre": {
+   "n": 290,
+   "bar_ok": 0.8,
+   "fish_ok": 0.879,
+   "bar_err_med": 0.0048,
+   "fish_err_med": 0.0004
+  },
+  "pred_bar_centre_std": 0.146,
+  "label_bar_centre_std": 0.146,
+  "corr_pred_vs_label_bar_centre": 0.857
+ },
+ "Flimsy_Rod": {
+  "centred(bar&fish within 0.1 of mid)": {
+   "n": 199,
+   "bar_ok": 0.935,
+   "fish_ok": 0.905,
+   "bar_err_med": 0.0008,
+   "fish_err_med": 0.0003
+  },
+  "off_centre": {
+   "n": 115,
+   "bar_ok": 0.548,
+   "fish_ok": 0.757,
+   "bar_err_med": 0.0188,
+   "fish_err_med": 0.0003
+  },
+  "pred_bar_centre_std": 0.111,
+  "label_bar_centre_std": 0.101,
+  "corr_pred_vs_label_bar_centre": 0.994
+ }
+}

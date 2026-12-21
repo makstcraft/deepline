@@ -1,0 +1,35 @@
+{
+ "Blade_of_Glop": {
+  "classical": {
+   "frames": 214,
+   "within_tol": 0.0,
+   "bar_edge_err_pct": 0.14,
+   "bar_edge_err_px": 2.0,
+   "fish_err_pct": 100.0,
+   "fish_err_px": 1391.0,
+   "false_fish": 0
+  },
+  "model": {
+   "frames": 214,
+   "within_tol": 0.963,
+   "bar_edge_err_pct": 0.13,
+   "bar_edge_err_px": 1.8,
+   "fish_err_pct": 0.08,
+   "fish_err_px": 1.1,
+   "false_fish": 0
+  },
+  "fusion": {
+   "frames": 214,
+   "within_tol": 0.967,
+   "bar_edge_err_pct": 0.13,
+   "bar_edge_err_px": 1.8,
+   "fish_err_pct": 0.08,
+   "fish_err_px": 1.1,
+   "false_fish": 0
+  },
+  "model_ms": 1.74,
+  "model_inf_per_s": 574,
+  "labels": "214 manual, 0 auto"
+ },
+ "_model": "models/candidates/reelnet_loop038.onnx"
+}

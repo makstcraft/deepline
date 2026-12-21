@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deepline</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="shell" id="shell">
+  <main class="panel" id="panel" aria-live="polite">
+    <div class="panel-inner" id="panelInner">
+      <div class="head">
+        <nav class="crumb">Deepline <span class="sep">/</span> <span id="crumb"></span></nav>
+        <h1 id="title"></h1>
+        <p class="summary" id="summary"></p>
+      </div>
+      <div id="body" class="body"></div>
+    </div>
+    <svg class="panel-wave" width="404" height="24" viewBox="0 0 404 24" aria-hidden="true">
+      <path d="M0 12c17-10 33 10 50 0s34 10 51 0 33 10 50 0 34 10 51 0 33 10 50 0 34 10 51 0 33 10 50 0 34 10 51 0V24H0z"/>
+    </svg>
+  </main>
+
+  <aside class="rail" aria-label="Deepline">
+    <button class="bobber" id="bobber" aria-label="Start fishing" data-tip="Start / stop" data-tip-key="toggle">
+      <span class="bob-bottom"></span>
+      <svg class="bob-mark" viewBox="0 0 16 16" aria-hidden="true">
+        <path class="play" d="M5 3.2v9.6c0 .5.5.8.9.5l7.2-4.8c.4-.3.4-.8 0-1L5.9 2.7c-.4-.3-.9 0-.9.5z"/>
+        <rect class="stop" x="2" y="2" width="12" height="12" rx="3"/>
+      </svg>
+    </button>
+    <div class="runtime pywebview-drag-region" id="runtime" title="Drag to move">0:00</div>
+    <svg class="squiggle" width="32" height="8" viewBox="0 0 32 8" aria-hidden="true"><path d="M0 4c4-4 8 4 12 0s8 4 12 0 6 2 8 0"/></svg>
+
+    <div class="icons" id="icons">
+      <span class="hl" id="hl" aria-hidden="true"></span>
+      <button class="ic" data-panel="stats" aria-label="Stats"><svg viewBox="0 0 24 24"><path d="M5 20V11 M12 20V4 M19 20v-6"/></svg></button>
+      <button class="ic" data-panel="catches" aria-label="Catch log"><svg viewBox="0 0 24 24"><path d="M3 12c3-5 10-6 14 0-4 6-11 5-14 0z M17 12l4-3v6z M8 11.5h.01"/></svg><span class="badge" id="bCatch" hidden></span></button>
+      <button class="ic" data-panel="reel" aria-label="Reel tuning"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0.01 0z M12 8a4 4 0 1 0 0.01 0z M12 12h.01"/></svg></button>
+      <svg class="squiggle" width="32" height="8" viewBox="0 0 32 8" aria-hidden="true"><path d="M0 4c4-4 8 4 12 0s8 4 12 0 6 2 8 0"/></svg>
+      <button class="ic" data-panel="bait" aria-label="Bait"><svg viewBox="0 0 24 24"><path d="M15 3v11a4 4 0 0 1-8 0v-2l2 2 M15 3l-2 2"/></svg></button>
+      <button class="ic" data-panel="totems" aria-label="Totems"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></button>
+      <button class="ic" data-panel="watchdog" aria-label="Watchdog"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z M9 12l2 2 4-4"/></svg></button>
+      <svg class="squiggle" width="32" height="8" viewBox="0 0 32 8" aria-hidden="true"><path d="M0 4c4-4 8 4 12 0s8 4 12 0 6 2 8 0"/></svg>
+      <button class="ic" data-panel="discord" aria-label="Discord pings"><svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z M10 21h4"/></svg><span class="badge" id="bAlert" hidden></span></button>
+      <button class="ic" data-panel="settings" aria-label="Settings" data-tip-key="recalibrate" data-tip-what="recalibrate"><svg viewBox="0 0 24 24"><path d="M12 9a3 3 0 1 0 0.01 0z M12 2v3 M12 19v3 M2 12h3 M19 12h3 M4.9 4.9L7 7 M17 17l2.1 2.1 M4.9 19.1L7 17 M17 7l2.1-2.1"/></svg></button>
+    </div>
+
+    <span class="grow"></span>
+    <div class="tank" role="img" aria-label="Catch progress" id="tank">
+      <div class="water" id="water"><svg class="wave" width="72" height="8" viewBox="0 0 72 8" aria-hidden="true"><path d="M0 4c4-4 8 4 12 0s8 4 12 0 8 4 12 0 8 4 12 0 8 4 12 0 8 4 12 0v4H0z"/></svg></div>
+      <span class="pct" id="tankPct">0</span>
+    </div>
+    <div class="fathom" id="fathom" role="status" aria-label="Fathom idle">
+      <svg class="fathom-mark" viewBox="0 0 24 24" aria-hidden="true"><path class="fm-line" d="M12 2.5v9.5"/><path class="fm-bob" d="M12 12l-2.6 3.6L12 21l2.6-5.4z"/><path class="fm-water" d="M2.5 16.5c2.2-1.8 4.4-1.8 6.4-.2M15.1 16.3c2-1.6 4.2-1.6 6.4.2"/></svg>
+      <span class="fdot" id="fdot" data-s="idle"></span>
+    </div>
+  </aside>
+
+  <div class="tip" id="tip" role="tooltip"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

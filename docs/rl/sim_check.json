@@ -1,0 +1,92 @@
+{
+ "real_train": {
+  "speed_p50": 0.024,
+  "speed_p90": 0.216,
+  "speed_p99": 0.752,
+  "acc_p90": 4.32,
+  "reversals_per_s": 1.28,
+  "range_p90": 0.235
+ },
+ "real_holdout": {
+  "speed_p50": 0.042,
+  "speed_p90": 0.138,
+  "speed_p99": 0.52,
+  "acc_p90": 1.44,
+  "reversals_per_s": 0.48,
+  "range_p90": 0.164
+ },
+ "sim_L1": {
+  "speed_p50": 0.025,
+  "speed_p90": 0.102,
+  "speed_p99": 0.169,
+  "acc_p90": 0.054,
+  "reversals_per_s": 0.11,
+  "range_p90": 0.285
+ },
+ "sim_L2": {
+  "speed_p50": 0.092,
+  "speed_p90": 0.573,
+  "speed_p99": 1.092,
+  "acc_p90": 0.961,
+  "reversals_per_s": 0.63,
+  "range_p90": 0.652
+ },
+ "sim_L3": {
+  "speed_p50": 0.135,
+  "speed_p90": 0.943,
+  "speed_p99": 1.396,
+  "acc_p90": 2.151,
+  "reversals_per_s": 1.14,
+  "range_p90": 0.656
+ },
+ "sim_L4": {
+  "speed_p50": 0.308,
+  "speed_p90": 1.287,
+  "speed_p99": 1.765,
+  "acc_p90": 5.32,
+  "reversals_per_s": 2.63,
+  "range_p90": 0.84
+ },
+ "sim_L5": {
+  "speed_p50": 0.547,
+  "speed_p90": 1.864,
+  "speed_p99": 2.291,
+  "acc_p90": 11.322,
+  "reversals_per_s": 3.91,
+  "range_p90": 0.921
+ },
+ "bar_speed_p50_p90_p99": {
+  "real_hand": [
+   0.043,
+   0.237,
+   0.678
+  ],
+  "sim_controller": [
+   0.099,
+   0.377,
+   0.532
+  ]
+ },
+ "phys": {
+  "acc_hold": 1.1314655172413763,
+  "acc_release": 1.1314655172413741,
+  "vmax": 0.5323275862068954,
+  "bounce": 0.0,
+  "n_bounce": 2,
+  "width_median": 0.19971264367816094,
+  "width_p10": 0.19971264367816088,
+  "width_p90": 0.20114942528735635,
+  "prog_gain_s": 0.13500000000000012,
+  "prog_loss_s": 0.1200000000000001,
+  "fish_jitter": 0.00035919540229883973,
+  "fish_dropout": 0.23160044930202317,
+  "latency_frames": [
+   1,
+   3
+  ],
+  "width_train": [
+   0.15,
+   0.7
+  ]
+ }
+}

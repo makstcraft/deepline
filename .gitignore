@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+config.json
+logs/
+*.log
+.env
+dist/
+build/
+*.zip
+dist/
+build-cache/
+
+docs/ui-check/
+
+# AI datasets / checkpoints (never commit)
+data/
+checkpoints/
+runs/
+models/reelnet_*.onnx
+models/candidates/
+deepline/ai/assets/flimsy/bg/
+
+# parked stale models (never tracked)
+parked/models/*.onnx
+
+build-cache/

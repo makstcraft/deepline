@@ -1,0 +1,112 @@
+[
+ {
+  "size": "1280x720",
+  "ui_scale": "h",
+  "calib_here": true,
+  "carried": "width 0.70x of the strip",
+  "progress": true,
+  "catch_ocr": true,
+  "catch_text": "You just caught a Nova Whiptail Catfish at 2.1kg! (8.71%)",
+  "strip_px": "707x98",
+  "pass": true
+ },
+ {
+  "size": "1600x900",
+  "ui_scale": "h",
+  "calib_here": true,
+  "carried": "width 0.70x of the strip",
+  "progress": true,
+  "catch_ocr": true,
+  "catch_text": "You just caught a Nova Whiptail Catfish at 2.1kg! (8.71%)",
+  "strip_px": "883x122",
+  "pass": true
+ },
+ {
+  "size": "1920x1080",
+  "ui_scale": "h",
+  "calib_here": true,
+  "carried": "width 0.70x of the strip",
+  "progress": true,
+  "catch_ocr": true,
+  "catch_text": "You just caught a Nova Whiptail Catfish at 2.1kg! (8.71%)",
+  "strip_px": "1060x147",
+  "pass": true
+ },
+ {
+  "size": "2560x1440",
+  "ui_scale": "h",
+  "calib_here": true,
+  "carried": "width 0.70x of the strip",
+  "progress": true,
+  "catch_ocr": true,
+  "catch_text": "You just caught a Nova Whiptail Catfish at 2.1kg! (8.71%)",
+  "strip_px": "1414x196",
+  "pass": true
+ },
+ {
+  "size": "3440x1417",
+  "ui_scale": "h",
+  "calib_here": true,
+  "carried": true,
+  "progress": true,
+  "catch_ocr": true,
+  "catch_text": "You just caught a",
+  "strip_px": "1391x193",
+  "pass": true
+ },
+ {
+  "size": "1280x720",
+  "ui_scale": "w",
+  "calib_here": true,
+  "carried": "width 0.90x of the strip",
+  "progress": true,
+  "catch_ocr": true,
+  "catch_text": "You just caught a Nova Whiptail Catfish at 2.1kg! (8.71%)",
+  "strip_px": "518x72",
+  "pass": true
+ },
+ {
+  "size": "1600x900",
+  "ui_scale": "w",
+  "calib_here": true,
+  "carried": "width 0.77x of the strip",
+  "progress": true,
+  "catch_ocr": true,
+  "catch_text": "You just caught a Nova Whiptail Catfish at 2.1kg! (8.71%)",
+  "strip_px": "647x90",
+  "pass": true
+ },
+ {
+  "size": "1920x1080",
+  "ui_scale": "w",
+  "calib_here": true,
+  "carried": "width 0.86x of the strip",
+  "progress": true,
+  "catch_ocr": true,
+  "catch_text": "You just caught a Nova Whiptail Catfish at 2.1kg! (8.71%)",
+  "strip_px": "776x108",
+  "pass": true
+ },
+ {
+  "size": "2560x1440",
+  "ui_scale": "w",
+  "calib_here": true,
+  "carried": "width 0.90x of the strip",
+  "progress": true,
+  "catch_ocr": true,
+  "catch_text": "You just caught a Nova Whiptail Catfish at 2.1kg! (8.71%)",
+  "strip_px": "1035x144",
+  "pass": true
+ },
+ {
+  "size": "3440x1417",
+  "ui_scale": "w",
+  "calib_here": true,
+  "carried": true,
+  "progress": true,
+  "catch_ocr": true,
+  "catch_text": "You just caught a",
+  "strip_px": "1391x193",
+  "pass": true
+ }
+]

@@ -1,0 +1,246 @@
+{
+ "old": {
+  "Predictive inside": {
+   "sim": {
+    "in_bar": 0.875,
+    "cdist": 0.439,
+    "clicks_s": 11.692,
+    "caught": 1.0
+   },
+   "Flimsy real fish": {
+    "in_bar": 0.908,
+    "cdist": 0.356,
+    "clicks_s": 10.35,
+    "caught": 0.3
+   },
+   "Blade real fish": {
+    "in_bar": 0.973,
+    "cdist": 0.284,
+    "clicks_s": 6.92,
+    "caught": 0.0
+   }
+  },
+  "Predictive centre": {
+   "sim": {
+    "in_bar": 0.87,
+    "cdist": 0.45,
+    "clicks_s": 11.626,
+    "caught": 1.0
+   },
+   "Flimsy real fish": {
+    "in_bar": 0.906,
+    "cdist": 0.345,
+    "clicks_s": 10.75,
+    "caught": 0.3
+   },
+   "Blade real fish": {
+    "in_bar": 0.973,
+    "cdist": 0.284,
+    "clicks_s": 7.23,
+    "caught": 0.0
+   }
+  },
+  "Predictive + edge_guard": {
+   "sim": {
+    "in_bar": 0.865,
+    "cdist": 0.453,
+    "clicks_s": 11.566,
+    "caught": 1.0
+   },
+   "Flimsy real fish": {
+    "in_bar": 0.91,
+    "cdist": 0.35,
+    "clicks_s": 10.63,
+    "caught": 0.3
+   },
+   "Blade real fish": {
+    "in_bar": 0.973,
+    "cdist": 0.292,
+    "clicks_s": 11.37,
+    "caught": 0.0
+   }
+  },
+  "hold-only centre": {
+   "sim": {
+    "in_bar": 0.871,
+    "cdist": 0.456,
+    "clicks_s": 14.28,
+    "caught": 1.0
+   },
+   "Flimsy real fish": {
+    "in_bar": 0.921,
+    "cdist": 0.274,
+    "clicks_s": 14.43,
+    "caught": 0.3
+   },
+   "Blade real fish": {
+    "in_bar": 0.973,
+    "cdist": 0.296,
+    "clicks_s": 14.78,
+    "caught": 0.0
+   }
+  },
+  "nudge centre": {
+   "sim": {
+    "in_bar": 0.874,
+    "cdist": 0.455,
+    "clicks_s": 22.308,
+    "caught": 1.0
+   },
+   "Flimsy real fish": {
+    "in_bar": 0.923,
+    "cdist": 0.272,
+    "clicks_s": 25.14,
+    "caught": 0.3
+   },
+   "Blade real fish": {
+    "in_bar": 0.973,
+    "cdist": 0.297,
+    "clicks_s": 25.57,
+    "caught": 0.0
+   }
+  },
+  "nudge edge": {
+   "sim": {
+    "in_bar": 0.863,
+    "cdist": 0.589,
+    "clicks_s": 23.052,
+    "caught": 1.0
+   },
+   "Flimsy real fish": {
+    "in_bar": 0.938,
+    "cdist": 0.311,
+    "clicks_s": 26.78,
+    "caught": 0.3
+   },
+   "Blade real fish": {
+    "in_bar": 0.973,
+    "cdist": 0.532,
+    "clicks_s": 27.73,
+    "caught": 0.0
+   }
+  }
+ },
+ "fit": {
+  "Predictive inside": {
+   "sim": {
+    "in_bar": 0.827,
+    "cdist": 0.585,
+    "clicks_s": 1.178,
+    "caught": 1.0
+   },
+   "Flimsy real fish": {
+    "in_bar": 0.865,
+    "cdist": 0.612,
+    "clicks_s": 0.92,
+    "caught": 0.3
+   },
+   "Blade real fish": {
+    "in_bar": 0.967,
+    "cdist": 0.4,
+    "clicks_s": 1.17,
+    "caught": 0.333
+   }
+  },
+  "Predictive centre": {
+   "sim": {
+    "in_bar": 0.828,
+    "cdist": 0.584,
+    "clicks_s": 1.194,
+    "caught": 1.0
+   },
+   "Flimsy real fish": {
+    "in_bar": 0.882,
+    "cdist": 0.571,
+    "clicks_s": 0.99,
+    "caught": 0.3
+   },
+   "Blade real fish": {
+    "in_bar": 0.967,
+    "cdist": 0.399,
+    "clicks_s": 1.17,
+    "caught": 0.333
+   }
+  },
+  "Predictive + edge_guard": {
+   "sim": {
+    "in_bar": 0.819,
+    "cdist": 0.585,
+    "clicks_s": 1.246,
+    "caught": 1.0
+   },
+   "Flimsy real fish": {
+    "in_bar": 0.879,
+    "cdist": 0.602,
+    "clicks_s": 0.92,
+    "caught": 0.3
+   },
+   "Blade real fish": {
+    "in_bar": 0.967,
+    "cdist": 0.414,
+    "clicks_s": 1.17,
+    "caught": 0.333
+   }
+  },
+  "hold-only centre": {
+   "sim": {
+    "in_bar": 0.845,
+    "cdist": 0.519,
+    "clicks_s": 2.3,
+    "caught": 1.0
+   },
+   "Flimsy real fish": {
+    "in_bar": 0.904,
+    "cdist": 0.41,
+    "clicks_s": 2.28,
+    "caught": 0.3
+   },
+   "Blade real fish": {
+    "in_bar": 0.967,
+    "cdist": 0.342,
+    "clicks_s": 2.55,
+    "caught": 0.333
+   }
+  },
+  "nudge centre": {
+   "sim": {
+    "in_bar": 0.841,
+    "cdist": 0.524,
+    "clicks_s": 6.338,
+    "caught": 1.0
+   },
+   "Flimsy real fish": {
+    "in_bar": 0.905,
+    "cdist": 0.408,
+    "clicks_s": 5.95,
+    "caught": 0.3
+   },
+   "Blade real fish": {
+    "in_bar": 0.967,
+    "cdist": 0.335,
+    "clicks_s": 6.84,
+    "caught": 0.333
+   }
+  },
+  "nudge edge": {
+   "sim": {
+    "in_bar": 0.839,
+    "cdist": 0.585,
+    "clicks_s": 7.85,
+    "caught": 1.0
+   },
+   "Flimsy real fish": {
+    "in_bar": 0.932,
+    "cdist": 0.468,
+    "clicks_s": 7.16,
+    "caught": 0.3
+   },
+   "Blade real fish": {
+    "in_bar": 0.967,
+    "cdist": 0.476,
+    "clicks_s": 7.37,
+    "caught": 0.333
+   }
+  }
+ }
+}

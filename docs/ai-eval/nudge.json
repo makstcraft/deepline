@@ -1,0 +1,621 @@
+{
+ "synthetic": {
+  "exact": {
+   "current (Predictive)": {
+    "steady": {
+     "in_bar": 0.984,
+     "clicks_s": 9.25,
+     "margin": 0.888,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.335
+    },
+    "bursts": {
+     "in_bar": 0.874,
+     "clicks_s": 13.37,
+     "margin": 0.692,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.086
+    },
+    "fakes": {
+     "in_bar": 0.932,
+     "clicks_s": 11.77,
+     "margin": 0.752,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.19
+    },
+    "erratic": {
+     "in_bar": 0.81,
+     "clicks_s": 16.59,
+     "margin": 0.556,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 0.922
+    },
+    "erratic+noise": {
+     "in_bar": 0.779,
+     "clicks_s": 7.36,
+     "margin": 0.627,
+     "caught": 0.938,
+     "n": 16,
+     "reward": 1.019
+    }
+   },
+   "hold-only centre": {
+    "steady": {
+     "in_bar": 0.984,
+     "clicks_s": 13.68,
+     "margin": 0.845,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.27
+    },
+    "bursts": {
+     "in_bar": 0.879,
+     "clicks_s": 15.53,
+     "margin": 0.688,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.068
+    },
+    "fakes": {
+     "in_bar": 0.926,
+     "clicks_s": 14.67,
+     "margin": 0.733,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.146
+    },
+    "erratic": {
+     "in_bar": 0.794,
+     "clicks_s": 16.63,
+     "margin": 0.552,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 0.904
+    },
+    "erratic+noise": {
+     "in_bar": 0.796,
+     "clicks_s": 9.52,
+     "margin": 0.645,
+     "caught": 0.938,
+     "n": 16,
+     "reward": 1.023
+    }
+   },
+   "hold-only edge": {
+    "steady": {
+     "in_bar": 0.983,
+     "clicks_s": 13.3,
+     "margin": 0.619,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.159
+    },
+    "bursts": {
+     "in_bar": 0.885,
+     "clicks_s": 16.64,
+     "margin": 0.562,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.0
+    },
+    "fakes": {
+     "in_bar": 0.9,
+     "clicks_s": 14.41,
+     "margin": 0.59,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.051
+    },
+    "erratic": {
+     "in_bar": 0.763,
+     "clicks_s": 17.05,
+     "margin": 0.504,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 0.845
+    },
+    "erratic+noise": {
+     "in_bar": 0.837,
+     "clicks_s": 9.74,
+     "margin": 0.573,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.026
+    }
+   },
+   "nudge centre": {
+    "steady": {
+     "in_bar": 0.984,
+     "clicks_s": 28.71,
+     "margin": 0.844,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.119
+    },
+    "bursts": {
+     "in_bar": 0.878,
+     "clicks_s": 21.32,
+     "margin": 0.687,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.008
+    },
+    "fakes": {
+     "in_bar": 0.926,
+     "clicks_s": 23.76,
+     "margin": 0.733,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.055
+    },
+    "erratic": {
+     "in_bar": 0.803,
+     "clicks_s": 18.91,
+     "margin": 0.552,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 0.89
+    },
+    "erratic+noise": {
+     "in_bar": 0.798,
+     "clicks_s": 13.48,
+     "margin": 0.641,
+     "caught": 0.938,
+     "n": 16,
+     "reward": 0.984
+    }
+   },
+   "nudge edge": {
+    "steady": {
+     "in_bar": 0.983,
+     "clicks_s": 27.34,
+     "margin": 0.618,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.019
+    },
+    "bursts": {
+     "in_bar": 0.886,
+     "clicks_s": 24.86,
+     "margin": 0.56,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 0.917
+    },
+    "fakes": {
+     "in_bar": 0.905,
+     "clicks_s": 23.58,
+     "margin": 0.594,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 0.966
+    },
+    "erratic": {
+     "in_bar": 0.759,
+     "clicks_s": 19.59,
+     "margin": 0.502,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 0.814
+    },
+    "erratic+noise": {
+     "in_bar": 0.837,
+     "clicks_s": 15.45,
+     "margin": 0.567,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 0.966
+    }
+   }
+  },
+  "sampled60": {
+   "current (Predictive)": {
+    "steady": {
+     "in_bar": 0.984,
+     "clicks_s": 9.25,
+     "margin": 0.888,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.335
+    },
+    "bursts": {
+     "in_bar": 0.874,
+     "clicks_s": 13.37,
+     "margin": 0.692,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.086
+    },
+    "fakes": {
+     "in_bar": 0.932,
+     "clicks_s": 11.77,
+     "margin": 0.752,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.19
+    },
+    "erratic": {
+     "in_bar": 0.81,
+     "clicks_s": 16.59,
+     "margin": 0.556,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 0.922
+    },
+    "erratic+noise": {
+     "in_bar": 0.779,
+     "clicks_s": 7.36,
+     "margin": 0.627,
+     "caught": 0.938,
+     "n": 16,
+     "reward": 1.019
+    }
+   },
+   "hold-only centre": {
+    "steady": {
+     "in_bar": 0.984,
+     "clicks_s": 13.68,
+     "margin": 0.845,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.27
+    },
+    "bursts": {
+     "in_bar": 0.879,
+     "clicks_s": 15.53,
+     "margin": 0.688,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.068
+    },
+    "fakes": {
+     "in_bar": 0.926,
+     "clicks_s": 14.67,
+     "margin": 0.733,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.146
+    },
+    "erratic": {
+     "in_bar": 0.794,
+     "clicks_s": 16.63,
+     "margin": 0.552,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 0.904
+    },
+    "erratic+noise": {
+     "in_bar": 0.796,
+     "clicks_s": 9.52,
+     "margin": 0.645,
+     "caught": 0.938,
+     "n": 16,
+     "reward": 1.023
+    }
+   },
+   "hold-only edge": {
+    "steady": {
+     "in_bar": 0.983,
+     "clicks_s": 13.3,
+     "margin": 0.619,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.159
+    },
+    "bursts": {
+     "in_bar": 0.885,
+     "clicks_s": 16.64,
+     "margin": 0.562,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.0
+    },
+    "fakes": {
+     "in_bar": 0.9,
+     "clicks_s": 14.41,
+     "margin": 0.59,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.051
+    },
+    "erratic": {
+     "in_bar": 0.763,
+     "clicks_s": 17.05,
+     "margin": 0.504,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 0.845
+    },
+    "erratic+noise": {
+     "in_bar": 0.837,
+     "clicks_s": 9.74,
+     "margin": 0.573,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.026
+    }
+   },
+   "nudge centre": {
+    "steady": {
+     "in_bar": 0.984,
+     "clicks_s": 22.47,
+     "margin": 0.862,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.19
+    },
+    "bursts": {
+     "in_bar": 0.871,
+     "clicks_s": 17.84,
+     "margin": 0.69,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.038
+    },
+    "fakes": {
+     "in_bar": 0.928,
+     "clicks_s": 20.42,
+     "margin": 0.729,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.088
+    },
+    "erratic": {
+     "in_bar": 0.802,
+     "clicks_s": 17.95,
+     "margin": 0.554,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 0.9
+    },
+    "erratic+noise": {
+     "in_bar": 0.793,
+     "clicks_s": 11.67,
+     "margin": 0.637,
+     "caught": 0.938,
+     "n": 16,
+     "reward": 0.995
+    }
+   },
+   "nudge edge": {
+    "steady": {
+     "in_bar": 0.982,
+     "clicks_s": 21.73,
+     "margin": 0.631,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 1.08
+    },
+    "bursts": {
+     "in_bar": 0.889,
+     "clicks_s": 19.89,
+     "margin": 0.565,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 0.973
+    },
+    "fakes": {
+     "in_bar": 0.899,
+     "clicks_s": 20.31,
+     "margin": 0.58,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 0.986
+    },
+    "erratic": {
+     "in_bar": 0.766,
+     "clicks_s": 19.4,
+     "margin": 0.515,
+     "caught": 1.0,
+     "n": 16,
+     "reward": 0.83
+    },
+    "erratic+noise": {
+     "in_bar": 0.815,
+     "clicks_s": 13.58,
+     "margin": 0.562,
+     "caught": 0.938,
+     "n": 16,
+     "reward": 0.96
+    }
+   }
+  }
+ },
+ "real": {
+  "exact": {
+   "current (Predictive)": {
+    "Flimsy reels": {
+     "in_bar": 0.908,
+     "clicks_s": 10.35,
+     "margin": 0.804,
+     "caught": 0.3,
+     "n": 30,
+     "reward": 1.207
+    },
+    "Blade of Glop (hold-out)": {
+     "in_bar": 0.973,
+     "clicks_s": 6.92,
+     "margin": 0.743,
+     "caught": 0.0,
+     "n": 9,
+     "reward": 1.275
+    }
+   },
+   "hold-only centre": {
+    "Flimsy reels": {
+     "in_bar": 0.921,
+     "clicks_s": 14.43,
+     "margin": 0.869,
+     "caught": 0.3,
+     "n": 30,
+     "reward": 1.211
+    },
+    "Blade of Glop (hold-out)": {
+     "in_bar": 0.973,
+     "clicks_s": 14.78,
+     "margin": 0.731,
+     "caught": 0.0,
+     "n": 9,
+     "reward": 1.191
+    }
+   },
+   "hold-only edge": {
+    "Flimsy reels": {
+     "in_bar": 0.938,
+     "clicks_s": 14.98,
+     "margin": 0.804,
+     "caught": 0.3,
+     "n": 30,
+     "reward": 1.19
+    },
+    "Blade of Glop (hold-out)": {
+     "in_bar": 0.973,
+     "clicks_s": 15.94,
+     "margin": 0.486,
+     "caught": 0.0,
+     "n": 9,
+     "reward": 1.057
+    }
+   },
+   "nudge centre": {
+    "Flimsy reels": {
+     "in_bar": 0.923,
+     "clicks_s": 25.14,
+     "margin": 0.871,
+     "caught": 0.3,
+     "n": 30,
+     "reward": 1.107
+    },
+    "Blade of Glop (hold-out)": {
+     "in_bar": 0.973,
+     "clicks_s": 25.57,
+     "margin": 0.731,
+     "caught": 0.0,
+     "n": 9,
+     "reward": 1.083
+    }
+   },
+   "nudge edge": {
+    "Flimsy reels": {
+     "in_bar": 0.938,
+     "clicks_s": 26.78,
+     "margin": 0.808,
+     "caught": 0.3,
+     "n": 30,
+     "reward": 1.074
+    },
+    "Blade of Glop (hold-out)": {
+     "in_bar": 0.973,
+     "clicks_s": 27.73,
+     "margin": 0.489,
+     "caught": 0.0,
+     "n": 9,
+     "reward": 0.94
+    }
+   }
+  },
+  "sampled60": {
+   "current (Predictive)": {
+    "Flimsy reels": {
+     "in_bar": 0.908,
+     "clicks_s": 10.35,
+     "margin": 0.804,
+     "caught": 0.3,
+     "n": 30,
+     "reward": 1.207
+    },
+    "Blade of Glop (hold-out)": {
+     "in_bar": 0.973,
+     "clicks_s": 6.92,
+     "margin": 0.743,
+     "caught": 0.0,
+     "n": 9,
+     "reward": 1.275
+    }
+   },
+   "hold-only centre": {
+    "Flimsy reels": {
+     "in_bar": 0.921,
+     "clicks_s": 14.43,
+     "margin": 0.869,
+     "caught": 0.3,
+     "n": 30,
+     "reward": 1.211
+    },
+    "Blade of Glop (hold-out)": {
+     "in_bar": 0.973,
+     "clicks_s": 14.78,
+     "margin": 0.731,
+     "caught": 0.0,
+     "n": 9,
+     "reward": 1.191
+    }
+   },
+   "hold-only edge": {
+    "Flimsy reels": {
+     "in_bar": 0.938,
+     "clicks_s": 14.98,
+     "margin": 0.804,
+     "caught": 0.3,
+     "n": 30,
+     "reward": 1.19
+    },
+    "Blade of Glop (hold-out)": {
+     "in_bar": 0.973,
+     "clicks_s": 15.94,
+     "margin": 0.486,
+     "caught": 0.0,
+     "n": 9,
+     "reward": 1.057
+    }
+   },
+   "nudge centre": {
+    "Flimsy reels": {
+     "in_bar": 0.926,
+     "clicks_s": 20.53,
+     "margin": 0.856,
+     "caught": 0.3,
+     "n": 30,
+     "reward": 1.149
+    },
+    "Blade of Glop (hold-out)": {
+     "in_bar": 0.973,
+     "clicks_s": 20.23,
+     "margin": 0.719,
+     "caught": 0.0,
+     "n": 9,
+     "reward": 1.13
+    }
+   },
+   "nudge edge": {
+    "Flimsy reels": {
+     "in_bar": 0.938,
+     "clicks_s": 21.62,
+     "margin": 0.763,
+     "caught": 0.3,
+     "n": 30,
+     "reward": 1.103
+    },
+    "Blade of Glop (hold-out)": {
+     "in_bar": 0.973,
+     "clicks_s": 23.4,
+     "margin": 0.46,
+     "caught": 0.0,
+     "n": 9,
+     "reward": 0.969
+    }
+   }
+  }
+ },
+ "learn": {
+  "acc_hold": 0.382,
+  "acc_release": 0.442,
+  "drag": 0.413,
+  "note": "median relative error (drag: absolute) after 1.5 s"
+ },
+ "seconds": 23
+}

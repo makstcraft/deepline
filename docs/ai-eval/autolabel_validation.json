@@ -1,0 +1,26 @@
+{
+ "Flimsy_Rod": {
+  "hand_frames": 156,
+  "kept": 154,
+  "within_kept_pct": 100.0,
+  "within_all_pct": 100.0
+ },
+ "Astraeus_Serenade": {
+  "hand_frames": 82,
+  "kept": 72,
+  "within_kept_pct": 0.0,
+  "within_all_pct": 0.0
+ },
+ "Blade_of_Glop": {
+  "hand_frames": 214,
+  "kept": 138,
+  "within_kept_pct": 61.6,
+  "within_all_pct": 46.7
+ },
+ "Onirifalx": {
+  "hand_frames": 35,
+  "kept": 11,
+  "within_kept_pct": 0.0,
+  "within_all_pct": 0.0
+ }
+}

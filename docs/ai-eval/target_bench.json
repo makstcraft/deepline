@@ -1,0 +1,147 @@
+{
+ "inside (current)": {
+  "sim (all levels)": {
+   "in_bar": 0.881,
+   "cdist": 0.432,
+   "near": 0.696,
+   "clicks_s": 11.642,
+   "caught": 1.0
+  },
+  "Flimsy reels": {
+   "in_bar": 0.908,
+   "clicks_s": 10.35,
+   "margin": 0.804,
+   "caught": 0.3,
+   "n": 30,
+   "cdist": 0.356,
+   "near": 0.829,
+   "reward": 1.207
+  },
+  "Blade of Glop (hold-out)": {
+   "in_bar": 0.973,
+   "clicks_s": 6.92,
+   "margin": 0.743,
+   "caught": 0.0,
+   "n": 9,
+   "cdist": 0.284,
+   "near": 0.896,
+   "reward": 1.275
+  }
+ },
+ "centre dz0.05": {
+  "sim (all levels)": {
+   "in_bar": 0.877,
+   "cdist": 0.44,
+   "near": 0.696,
+   "clicks_s": 11.61,
+   "caught": 1.0
+  },
+  "Flimsy reels": {
+   "in_bar": 0.906,
+   "clicks_s": 10.75,
+   "margin": 0.819,
+   "caught": 0.3,
+   "n": 30,
+   "cdist": 0.345,
+   "near": 0.836,
+   "reward": 1.208
+  },
+  "Blade of Glop (hold-out)": {
+   "in_bar": 0.973,
+   "clicks_s": 7.23,
+   "margin": 0.743,
+   "caught": 0.0,
+   "n": 9,
+   "cdist": 0.284,
+   "near": 0.902,
+   "reward": 1.272
+  }
+ },
+ "centre dz0.1": {
+  "sim (all levels)": {
+   "in_bar": 0.878,
+   "cdist": 0.447,
+   "near": 0.688,
+   "clicks_s": 11.434,
+   "caught": 1.0
+  },
+  "Flimsy reels": {
+   "in_bar": 0.908,
+   "clicks_s": 10.35,
+   "margin": 0.804,
+   "caught": 0.3,
+   "n": 30,
+   "cdist": 0.356,
+   "near": 0.829,
+   "reward": 1.207
+  },
+  "Blade of Glop (hold-out)": {
+   "in_bar": 0.973,
+   "clicks_s": 7.03,
+   "margin": 0.735,
+   "caught": 0.0,
+   "n": 9,
+   "cdist": 0.292,
+   "near": 0.911,
+   "reward": 1.27
+  }
+ },
+ "centre dz0.2": {
+  "sim (all levels)": {
+   "in_bar": 0.879,
+   "cdist": 0.465,
+   "near": 0.678,
+   "clicks_s": 11.128,
+   "caught": 1.0
+  },
+  "Flimsy reels": {
+   "in_bar": 0.905,
+   "clicks_s": 10.3,
+   "margin": 0.762,
+   "caught": 0.233,
+   "n": 30,
+   "cdist": 0.401,
+   "near": 0.794,
+   "reward": 1.183
+  },
+  "Blade of Glop (hold-out)": {
+   "in_bar": 0.973,
+   "clicks_s": 6.3,
+   "margin": 0.7,
+   "caught": 0.0,
+   "n": 9,
+   "cdist": 0.327,
+   "near": 0.886,
+   "reward": 1.26
+  }
+ },
+ "centre dz0.3": {
+  "sim (all levels)": {
+   "in_bar": 0.871,
+   "cdist": 0.497,
+   "near": 0.652,
+   "clicks_s": 10.932,
+   "caught": 1.0
+  },
+  "Flimsy reels": {
+   "in_bar": 0.894,
+   "clicks_s": 9.9,
+   "margin": 0.705,
+   "caught": 0.233,
+   "n": 30,
+   "cdist": 0.466,
+   "near": 0.752,
+   "reward": 1.147
+  },
+  "Blade of Glop (hold-out)": {
+   "in_bar": 0.973,
+   "clicks_s": 5.49,
+   "margin": 0.689,
+   "caught": 0.0,
+   "n": 9,
+   "cdist": 0.339,
+   "near": 0.902,
+   "reward": 1.263
+  }
+ }
+}

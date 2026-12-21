@@ -1,0 +1,24 @@
+{
+ "real_edge_density": 0.0538,
+ "L1": {
+  "hist_bhattacharyya_vs_real": 0.696,
+  "edge_density": 0.0517
+ },
+ "L2": {
+  "hist_bhattacharyya_vs_real": 0.663,
+  "edge_density": 0.0666
+ },
+ "L3": {
+  "hist_bhattacharyya_vs_real": 0.621,
+  "edge_density": 0.0893
+ },
+ "L4": {
+  "hist_bhattacharyya_vs_real": 0.617,
+  "edge_density": 0.0781
+ },
+ "L5": {
+  "hist_bhattacharyya_vs_real": 0.656,
+  "edge_density": 0.0716
+ },
+ "blade_vs_trainreal_hist": 0.647
+}

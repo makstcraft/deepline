@@ -1,0 +1,213 @@
+{
+ "sets": {
+  "Flimsy val (hand)": 156,
+  "Blade of Glop HOLD-OUT (hand)": 214
+ },
+ "models": {
+  "reelnet_uni2": {
+   "Flimsy val (hand)": {
+    "hand": {
+     "n": 156,
+     "bar": 0.9808,
+     "fish": 1.0,
+     "both": 0.9808
+    },
+    "auto": {
+     "n": 156,
+     "bar": 0.7308,
+     "fish": 0.891,
+     "both": 0.7115
+    },
+    "hand_centred": {
+     "n": 119,
+     "bar": 0.9748,
+     "fish": 1.0,
+     "both": 0.9748
+    },
+    "hand_off": {
+     "n": 37,
+     "bar": 1.0,
+     "fish": 1.0,
+     "both": 1.0
+    }
+   },
+   "Blade of Glop HOLD-OUT (hand)": {
+    "hand": {
+     "n": 214,
+     "bar": 0.9813,
+     "fish": 0.9907,
+     "both": 0.972
+    },
+    "auto": {
+     "n": 201,
+     "bar": 0.9552,
+     "fish": 0.9104,
+     "both": 0.8806
+    },
+    "hand_centred": {
+     "n": 88,
+     "bar": 0.9773,
+     "fish": 1.0,
+     "both": 0.9773
+    },
+    "hand_off": {
+     "n": 126,
+     "bar": 0.9841,
+     "fish": 0.9841,
+     "both": 0.9683
+    }
+   },
+   "by_width": {
+    "narrow": {
+     "n": 661,
+     "bar": 0.9909,
+     "fish": 0.9939,
+     "both": 0.9849
+    },
+    "medium": {
+     "n": 20,
+     "bar": 0.6,
+     "fish": 0.75,
+     "both": 0.55
+    }
+   }
+  },
+  "reelnet_uni2.int8": {
+   "Flimsy val (hand)": {
+    "hand": {
+     "n": 156,
+     "bar": 0.9744,
+     "fish": 1.0,
+     "both": 0.9744
+    },
+    "auto": {
+     "n": 156,
+     "bar": 0.7372,
+     "fish": 0.891,
+     "both": 0.7179
+    },
+    "hand_centred": {
+     "n": 119,
+     "bar": 0.9664,
+     "fish": 1.0,
+     "both": 0.9664
+    },
+    "hand_off": {
+     "n": 37,
+     "bar": 1.0,
+     "fish": 1.0,
+     "both": 1.0
+    }
+   },
+   "Blade of Glop HOLD-OUT (hand)": {
+    "hand": {
+     "n": 214,
+     "bar": 0.9766,
+     "fish": 0.986,
+     "both": 0.9673
+    },
+    "auto": {
+     "n": 201,
+     "bar": 0.9502,
+     "fish": 0.9055,
+     "both": 0.8756
+    },
+    "hand_centred": {
+     "n": 88,
+     "bar": 0.9659,
+     "fish": 0.9886,
+     "both": 0.9659
+    },
+    "hand_off": {
+     "n": 126,
+     "bar": 0.9841,
+     "fish": 0.9841,
+     "both": 0.9683
+    }
+   },
+   "by_width": {
+    "narrow": {
+     "n": 661,
+     "bar": 0.9924,
+     "fish": 0.9939,
+     "both": 0.9864
+    },
+    "medium": {
+     "n": 20,
+     "bar": 0.5,
+     "fish": 0.75,
+     "both": 0.45
+    }
+   }
+  },
+  "loop038 (latest)": {
+   "Flimsy val (hand)": {
+    "hand": {
+     "n": 156,
+     "bar": 0.9808,
+     "fish": 1.0,
+     "both": 0.9808
+    },
+    "auto": {
+     "n": 156,
+     "bar": 0.7308,
+     "fish": 0.891,
+     "both": 0.7115
+    },
+    "hand_centred": {
+     "n": 119,
+     "bar": 0.9748,
+     "fish": 1.0,
+     "both": 0.9748
+    },
+    "hand_off": {
+     "n": 37,
+     "bar": 1.0,
+     "fish": 1.0,
+     "both": 1.0
+    }
+   },
+   "Blade of Glop HOLD-OUT (hand)": {
+    "hand": {
+     "n": 214,
+     "bar": 0.972,
+     "fish": 0.986,
+     "both": 0.9626
+    },
+    "auto": {
+     "n": 201,
+     "bar": 0.9502,
+     "fish": 0.9055,
+     "both": 0.8756
+    },
+    "hand_centred": {
+     "n": 88,
+     "bar": 0.9659,
+     "fish": 1.0,
+     "both": 0.9659
+    },
+    "hand_off": {
+     "n": 126,
+     "bar": 0.9762,
+     "fish": 0.9762,
+     "both": 0.9603
+    }
+   },
+   "by_width": {
+    "narrow": {
+     "n": 661,
+     "bar": 0.9924,
+     "fish": 0.9955,
+     "both": 0.9879
+    },
+    "medium": {
+     "n": 20,
+     "bar": 0.5,
+     "fish": 0.75,
+     "both": 0.45
+    }
+   }
+  }
+ },
+ "skipped": "Nates Blade: no hand labels yet"
+}
