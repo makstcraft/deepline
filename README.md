@@ -4,67 +4,99 @@
 
 <h1 align="center">Deepline</h1>
 
-<p align="center">An external, pixel-only fishing macro for the Roblox game Fisch, on Windows 10/11.</p>
+<p align="center">An auto-fishing helper for the Roblox game Fisch, on Windows 10 and 11.</p>
 
-> **Unofficial.** Deepline is not affiliated with, endorsed by, or connected to Roblox Corporation
-> or the developers of Fisch. Using macros may break Roblox's Terms of Use. Use it at your own risk:
-> your account, your responsibility.
+> **Unofficial.** Deepline is not made by, endorsed by, or connected to Roblox Corporation or
+> the developers of Fisch. Using macros may break Roblox's Terms of Use and could get your
+> account punished. Use it at your own risk.
 
-## Highlights
+## What it does
 
-| Highlight | What it means |
+Deepline plays the reeling minigame in Fisch for you. It watches the screen, finds the reel bar
+and the fish, and presses the mouse and keys the way you would.
+
+- **Only looks and clicks.** It never reads game memory, injects anything, or changes Roblox files.
+- **No setup.** Press Start and it finds the reel on its own.
+- **Emergency stop.** Press **F8** at any time to release every key and stop.
+- **Stays on your PC.** Settings and logs are saved locally, nothing is uploaded.
+
+## Download and install
+
+1. Go to the [**latest release**](https://github.com/makstcraft/deepline/releases/latest) and
+   download **`Deepline-0.1.0-rc1-Setup.exe`** (about 100 MB).
+2. Run it. You don't need admin rights or Python.
+3. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**.
+   This happens because the file is not code-signed, not because anything was found in it.
+4. A window copies the files and asks one question (desktop shortcut yes/no).
+   At the end, **Deepline Doctor** checks your PC: every line should say OK.
+   "Roblox: not found" is fine if Roblox is closed.
+
+## How to use it
+
+1. Open Roblox, join Fisch and equip your rod.
+2. Open **Deepline** from the Start menu.
+3. Press **Start** (or **F6**). Deepline brings Roblox to the front and sets itself up.
+4. Keep your hands off the mouse and keyboard while it fishes.
+
+| Key | What it does |
 |---|---|
-| Pixel-only | It captures the screen and sends keyboard and mouse input. It never reads game memory, injects code, or touches Roblox files. |
-| Fathom reel model | A small ReelNet model (INT8 ONNX, about 117 KB) reads the reel bar and fish position on the CPU. Model card: [`models/README.md`](./models/README.md). |
-| Classical fallback | Settings → Reel detector: *Fathom (auto)* fuses the model with a classical detector; *Classical* turns the model off. |
-| Kill key | **F8** releases every key and stops at once. F6 starts/stops, F7 recalibrates, F9 records. All rebindable in Settings. |
-| Local only | Config, database and logs live in `%APPDATA%\Deepline\`, never in the repo. |
+| **F6** | Start / stop |
+| **F7** | Recalibrate (find the reel again) |
+| **F8** | Emergency stop: releases everything, works any time |
+| **F9** | Record a short clip for a bug report |
 
-## Quick Install
+You can change the keys in **Settings**.
 
-Needs Python 3.11+ on PATH.
+## Questions
+
+**Does it work with every rod?**
+It works best with common rods. Some tilted or unusual reel bars (for example Onirifalx) are
+not read well yet.
+
+**Can I get banned?**
+Possibly. Any macro can break Roblox's rules. Deepline only uses the screen and normal input,
+but that is no guarantee. Your account, your choice.
+
+**Something is not working.**
+Open **Settings → Deepline Doctor → Save diagnostics**. A small text file appears on your
+Desktop (versions and check results only, no screenshots). Attach it to a new
+[issue](https://github.com/makstcraft/deepline/issues).
+
+**How do I update?**
+Download and run the newer `Setup.exe`. Your settings are kept.
+
+**How do I uninstall?**
+Windows **Settings → Apps → Deepline → Uninstall**. It asks before deleting your settings.
+
+**Which Windows versions?**
+Windows 10 and 11 (64-bit). It was tested on Windows 10; Windows 11 is expected to work but is
+not yet confirmed.
+
+## For developers
+
+Run from source (needs Python 3.11+ on PATH):
 
 ```text
 setup.bat
-```
-
-`setup.bat` creates `.venv` and installs `requirements.txt`.
-
-## Quick Start
-
-```text
 run.bat --dry-run
 ```
 
-`--dry-run` sends no keyboard or mouse input, so you can check detection safely. Run `run.bat`
-without it to fish. `run.bat --debug` adds an event log, snapshots, recording and a local
-control API bound to 127.0.0.1.
+`--dry-run` sends no input, so you can watch detection safely. `run.bat --debug` adds an event
+log, snapshots and a local control API bound to 127.0.0.1. Tests: `.venv\Scripts\python -m tests.run_all`.
 
-## Model scores
-
-Offline scores only, from hand-labelled frames (fish and both bar edges within 2 % of the width).
-They are not a promise of in-game results. See [`models/README.md`](./models/README.md) and
-[`docs/ai-eval/`](./docs/ai-eval/).
+The reel is read by **Fathom**, a small ReelNet model (INT8 ONNX, about 117 KB, CPU only),
+fused with a classical detector. Offline scores on hand-labelled frames (fish and both bar
+edges within 2 % of the width; not a promise of in-game results):
 
 | Set | INT8 (shipped) |
 |---|---|
 | Flimsy Rod validation, 156 frames | 97.4 % |
 | Blade of Glop hold-out, 214 frames | 95.8 % |
 
-Known weakness: tilted or unusual rods such as Onirifalx.
-
-## Platform
-
-Windows 10 and 11. Tested on Windows 10 (build 19045); Windows 11 is not yet verified.
-
-## Documentation
-
-| Topic | Link |
-|---|---|
-| Code layout | [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) |
-| Parked code | [`docs/PARKING.md`](./docs/PARKING.md) |
-| Offline detector replay | `.venv\Scripts\python -m deepline.replay <recording folder>` |
+More: [model card](./models/README.md), [code layout](./docs/ARCHITECTURE.md),
+[evaluation data](./docs/ai-eval/).
 
 ## License
 
-See [`LICENSE`](./LICENSE).
+[MIT](./LICENSE). The Setup.exe also contains Python and third-party libraries under their own
+licences (copied alongside them in the install folder).
