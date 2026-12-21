@@ -84,6 +84,8 @@ def runtime(dst: Path) -> None:
     for p in PKGS:
         s = VENV_SITE / p
         (shutil.copytree(s, site / p, ignore=ign) if s.is_dir() else shutil.copy2(s, site / p))
+    # onnxruntime/tools: model-conversion scripts, never imported at runtime; holds the longest paths
+    shutil.rmtree(site / "onnxruntime" / "tools", ignore_errors=True)
     for pyd in VENV_SITE.glob("_cffi_backend*.pyd"):
         shutil.copy2(pyd, site / pyd.name)
     for di in VENV_SITE.glob("*.dist-info"):

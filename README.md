@@ -59,6 +59,15 @@ not read well yet.
 Possibly. Any macro can break Roblox's rules. Deepline only uses the screen and normal input,
 but that is no guarantee. Your account, your choice.
 
+**Install.bat doesn't work.**
+- Nothing happens or a message says "cannot be installed from inside the zip": you opened the zip
+  without extracting it. Right-click the zip, choose **Extract All**, then run `Install.bat` from
+  the extracted folder.
+- "Only N of M files were extracted": the folder path was too long, or your antivirus removed a
+  file. Extract to a short folder such as `C:\Deepline-setup` and try again.
+- Anything else: the window stays open and says what went wrong. The full log is in
+  `%LOCALAPPDATA%\Deepline\install.log`; attach it to an [issue](https://github.com/makstcraft/deepline/issues).
+
 **Something is not working.**
 Open **Settings → Deepline Doctor → Save diagnostics**. A small text file appears on your
 Desktop (versions and check results only, no screenshots). Attach it to a new
