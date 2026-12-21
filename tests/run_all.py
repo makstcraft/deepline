@@ -11,7 +11,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MODULES = ["tests.test_reelfind", "tests.test_catch", "tests.test_reel_loop", "tests.test_reel_start", "tests.test_selfheal", "tests.test_record_only", "tests.test_tap_timing",
+MODULES = ["tests.test_reelfind", "tests.test_catch", "tests.test_reel_loop", "tests.test_reel_start", "tests.test_selfheal", "tests.test_hotkeys", "tests.test_record_only", "tests.test_tap_timing",
            "tests.test_autotest_report", "tests.test_smoke"]
 
 

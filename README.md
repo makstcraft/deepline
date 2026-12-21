@@ -23,11 +23,13 @@ and the fish, and presses the mouse and keys the way you would.
 ## Download and install
 
 1. Go to the [**latest release**](https://github.com/makstcraft/deepline/releases/latest) and
-   download **`Deepline-0.1.0-rc1-Setup.exe`** (about 100 MB).
-2. Run it. You don't need admin rights or Python.
-3. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**.
-   This happens because the file is not code-signed, not because anything was found in it.
-4. A window copies the files and asks one question (desktop shortcut yes/no).
+   download **`Deepline-0.1.0-rc1.zip`** (about 100 MB).
+2. Right-click the zip and choose **Extract All**. Don't run anything from inside the zip.
+3. Open the extracted folder and double-click **`Install.bat`**. You don't need admin rights or Python.
+4. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**.
+   Windows warns because the files are not code-signed yet, not because anything was found in them.
+   The source is public and every release lists SHA-256 hashes to compare with.
+5. A window copies the files and asks one question (desktop shortcut yes/no).
    At the end, **Deepline Doctor** checks your PC: every line should say OK.
    "Roblox: not found" is fine if Roblox is closed.
 
@@ -63,7 +65,7 @@ Desktop (versions and check results only, no screenshots). Attach it to a new
 [issue](https://github.com/makstcraft/deepline/issues).
 
 **How do I update?**
-Download and run the newer `Setup.exe`. Your settings are kept.
+Download the newer zip, extract it and run its `Install.bat`. Your settings are kept.
 
 **How do I uninstall?**
 Windows **Settings → Apps → Deepline → Uninstall**. It asks before deleting your settings.
@@ -98,5 +100,5 @@ More: [model card](./models/README.md), [code layout](./docs/ARCHITECTURE.md),
 
 ## License
 
-[MIT](./LICENSE). The Setup.exe also contains Python and third-party libraries under their own
+[MIT](./LICENSE). The release zip also contains Python and third-party libraries under their own
 licences (copied alongside them in the install folder).

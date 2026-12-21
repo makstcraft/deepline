@@ -35,9 +35,9 @@ VENV_SITE = ROOT / ".venv" / "Lib" / "site-packages"
 # Runtime packages (import names as folders/files in site-packages) + their dist-info.
 PKGS = ["PIL", "cffi", "bottle.py", "clr.py", "clr_loader", "comtypes", "cv2", "dxcam", "flatbuffers",
         "google", "mss", "numpy", "numpy.libs", "onnxruntime", "packaging", "proxy_tools", "pycparser",
-        "pynput", "pythonnet", "six.py", "typing_extensions.py", "webview", "winocr.py", "winrt"]
+        "pythonnet", "six.py", "typing_extensions.py", "webview", "winocr.py", "winrt"]
 DISTS = ["pillow", "cffi", "bottle", "clr_loader", "comtypes", "opencv_python", "dxcam", "flatbuffers",
-         "protobuf", "mss", "numpy", "onnxruntime", "packaging", "proxy_tools", "pycparser", "pynput",
+         "protobuf", "mss", "numpy", "onnxruntime", "packaging", "proxy_tools", "pycparser",
          "pythonnet", "six", "typing_extensions", "pywebview", "winocr", "winrt"]
 
 # Dev-only code left out of the release.
